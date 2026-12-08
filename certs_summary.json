@@ -1,0 +1,37 @@
+{
+  "bruteforce_matrix_checks": 13,
+  "cert_sha256": "e396b33652ebb1af1a8af2d30cf7284a5994b9e72c3ba59a3c1189f38d193e7d",
+  "certificates": {
+    "4L_sharp": {
+      "den": 8,
+      "eqs": 51,
+      "minors": 21,
+      "n0": 4
+    },
+    "4U": {
+      "den": 8,
+      "eqs": 51,
+      "minors": 25,
+      "n0": 4
+    },
+    "5L": {
+      "den": 4,
+      "eqs": 51,
+      "minors": 26,
+      "n0": 6
+    },
+    "5U": {
+      "den": 4,
+      "eqs": 51,
+      "minors": 25,
+      "n0": 5
+    }
+  },
+  "counterexample_5_5_exact": [
+    "-96387/80000",
+    "-470844/390625"
+  ],
+  "master_sha256": "6e22b00ed5db22b00b69a5d0decfde3f4dd6c23382fb5d2f5a012126a7f8353b",
+  "total_orbit_eqs": 204,
+  "total_zzn_minors": 97
+}
